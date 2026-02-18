@@ -1,0 +1,48 @@
+{
+  "agent_name": "Idea Expansion Agent",
+  "agent_id": "69955efbf73b5d7f4470d2eb",
+  "description": "Takes a thought's transcript and summary, then generates a comprehensive idea expansion including 8-15 bullet features, 3-5 user stories, MVP scope vs. later breakdown, risks/assumptions, and a next actions checklist.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "features": [
+      "string"
+    ],
+    "user_stories": [
+      "string"
+    ],
+    "mvp_scope": [
+      "string"
+    ],
+    "future_scope": [
+      "string"
+    ],
+    "risks": [
+      "string"
+    ],
+    "next_actions": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "features": [
+      "sample string"
+    ],
+    "user_stories": [
+      "sample string"
+    ],
+    "mvp_scope": [
+      "sample string"
+    ],
+    "future_scope": [
+      "sample string"
+    ],
+    "risks": [
+      "sample string"
+    ],
+    "next_actions": [
+      "sample string"
+    ]
+  }
+}

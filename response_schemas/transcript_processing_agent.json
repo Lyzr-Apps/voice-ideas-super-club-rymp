@@ -1,0 +1,14 @@
+{
+  "agent_name": "Transcript Processing Agent",
+  "agent_id": "69955eeae5514a50d82e9599",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "summary": "string",
+    "detected_category": "string",
+    "confidence_score": "number",
+    "intent_flags": "string[]",
+    "suggested_title": "string"
+  }
+}

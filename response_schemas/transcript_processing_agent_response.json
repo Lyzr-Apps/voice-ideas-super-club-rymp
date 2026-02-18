@@ -1,0 +1,26 @@
+{
+  "agent_name": "Transcript Processing Agent",
+  "agent_id": "69955eeae5514a50d82e9599",
+  "description": "Analyzes a voice transcript to detect user intents (manual category commands like \"save this as Product Idea\"), generates a concise 1-2 sentence summary of the thought, and assigns an appropriate category from the user's category list. Returns structured JSON with summary, detected_category, and intent_flags.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "summary": "string",
+    "detected_category": "string",
+    "confidence_score": "number",
+    "intent_flags": [
+      "string"
+    ],
+    "suggested_title": "string"
+  },
+  "example_response": {
+    "summary": "A concise 1-2 sentence summary of the transcript",
+    "detected_category": "The category assigned to this thought",
+    "confidence_score": 0,
+    "intent_flags": [
+      "sample string"
+    ],
+    "suggested_title": "A short suggested title for the thought"
+  }
+}

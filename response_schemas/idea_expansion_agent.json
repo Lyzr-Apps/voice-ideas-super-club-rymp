@@ -1,0 +1,15 @@
+{
+  "agent_name": "Idea Expansion Agent",
+  "agent_id": "69955efbf73b5d7f4470d2eb",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "features": "string[]",
+    "user_stories": "string[]",
+    "mvp_scope": "string[]",
+    "future_scope": "string[]",
+    "risks": "string[]",
+    "next_actions": "string[]"
+  }
+}
